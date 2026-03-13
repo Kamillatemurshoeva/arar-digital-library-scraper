@@ -1,7 +1,7 @@
 
 # ARAR Collection 13 Scraper
 
-This repository contains a Python scraper designed to extract **metadata from the Pan-Armenian Digital Library (ARAR)**.
+This repository contains a Python scraper designed to extract **metadata from the Pan-Armenian Digital Library (ARAR)**. The collection contains the publications of the Institute of Arts of NAS RA.
 
 The project is part of **Open Data Armenia**, an initiative that aims to collect and document Armenian cultural heritage around the world.
 
